@@ -1,0 +1,1 @@
+# bitcoinayt-smartphone
